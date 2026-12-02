@@ -1,0 +1,60 @@
+Data source: python_class_question.html (colours of dresses worn Monday to Friday)
+Total shirts counted: 95
+
+COLOUR FREQUENCIES
+
+BLUE    : 30
+WHITE   : 16
+GREEN   : 10
+ORANGE  : 9
+RED     : 9
+BROWN   : 6
+YELLOW  : 5
+PINK    : 5
+CREAM   : 2
+ARSH    : 1
+BLEW    : 1
+BLACK   : 1
+
+
+
+ANSWERS
+
+1. Which color of shirt is the mean color?
+   ORANGE
+   Method: the average frequency is 95 / 12 colours = 7.92. Orange (9) is
+   the colour whose frequency is closest to that average. Red (9) ties with
+   Orange, and the script returns the first one it meets (Orange).
+
+2. Which color is mostly worn throughout the week?
+   BLUE (worn 30 times)
+
+3. Which color is the median?
+   GREEN
+   Method: every shirt is sorted by how common its colour is, and the
+   middle shirt (the 48th of 95) is Green.
+
+4. BONUS - Variance of the colours
+   68.99
+   Method: sample variance of the 12 frequency values.
+
+5. BONUS - Probability that a randomly chosen colour is red
+   9 / 95 = 0.0947 (about 9.47%)
+
+6. Save the colours and their frequencies in PostgreSQL
+   Done in code (function save_to_postgres in bincom_test.py).
+   Table: colour_frequencies (colour VARCHAR PRIMARY KEY, frequency INTEGER)
+   One row per colour, with the frequencies listed above.
+   (Not run here, because it needs a local PostgreSQL database.)
+
+7. BONUS - Recursive search for a number in a list
+   Done in code (function recursive_search in bincom_test.py).
+   Example: searching [4, 8, 15, 16, 23, 42] for 23 returns index 4.
+
+8. Random 4-digit number of 0s and 1s converted to base 10
+   Done in code. The result is different on every run.
+   Example run: 1011 in binary = 11 in base 10.
+
+9. Sum of the first 50 Fibonacci numbers
+   20,365,011,073
+   (Sequence starts 0, 1, 1, 2, 3, 5, ...)
